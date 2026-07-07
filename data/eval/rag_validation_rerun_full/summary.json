@@ -1,0 +1,28 @@
+[
+  {
+    "system": "full_financialrag",
+    "samples": 21,
+    "completed_samples": 21,
+    "failed_samples": 0,
+    "evidence_hit": 0.5238,
+    "answer_correctness": 0.6825,
+    "citation_support": 0.5238,
+    "insufficient_handling": 0.2944,
+    "follow_up_resolution": 0.7792,
+    "context_safety": 1.0,
+    "elapsed_seconds": 2207.866
+  },
+  {
+    "system": "hybrid_rag",
+    "samples": 21,
+    "completed_samples": 21,
+    "failed_samples": 0,
+    "evidence_hit": 0.2143,
+    "answer_correctness": 0.5397,
+    "citation_support": 0.2143,
+    "insufficient_handling": 0.0,
+    "follow_up_resolution": 0.7792,
+    "context_safety": 0.7143,
+    "elapsed_seconds": 842.016
+  }
+]
